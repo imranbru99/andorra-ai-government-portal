@@ -1,0 +1,727 @@
+{
+  "name": "Andorra",
+  "slug": "andorra",
+  "iso2": "AD",
+  "accent": "#10069F",
+  "capital": "Andorra la Vella",
+  "officialName": "Principality of Andorra",
+  "tagline": "Parròquia files for the Espot government, from CASS to the finance ministry",
+  "population": "~87,000 (2025 estimate)",
+  "departmentsOnline": 11,
+  "languages": [
+    "Catalan"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "CASS is the social-security name residents actually use",
+    "The eleven Espot portfolios match the 16 May 2023 decree, including justice and interior as one desk",
+    "The seven parishes are the whole map"
+  ],
+  "priorityServices": [
+    "ministry-of-health",
+    "ministry-of-institutional-relations-education-and-universities",
+    "ministry-of-finance",
+    "ministry-of-external-affairs",
+    "ministry-of-justice-and-interior",
+    "ministry-of-social-affairs-and-civil-service"
+  ],
+  "nationalFocus": "Espot executive council: CASS, the finance ministry, education and universities, and the seven parishes.",
+  "geo": {
+    "levels": [
+      "Parish",
+      "Locality",
+      "Quarter"
+    ],
+    "regions": [
+      {
+        "name": "Andorra la Vella",
+        "districts": [
+          {
+            "name": "Andorra la Vella",
+            "areas": [
+              "Santa Coloma",
+              "La Margineda"
+            ]
+          },
+          {
+            "name": "Santa Coloma",
+            "areas": [
+              "Santa Coloma",
+              "Aixovall"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Canillo",
+        "districts": [
+          {
+            "name": "Canillo",
+            "areas": [
+              "Canillo",
+              "Soldeu"
+            ]
+          },
+          {
+            "name": "Soldeu",
+            "areas": [
+              "Soldeu",
+              "El Tarter"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Encamp",
+        "districts": [
+          {
+            "name": "Encamp",
+            "areas": [
+              "Encamp",
+              "El Pas de la Casa"
+            ]
+          },
+          {
+            "name": "El Pas de la Casa",
+            "areas": [
+              "Pas de la Casa",
+              "Grau Roig"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Escaldes-Engordany",
+        "districts": [
+          {
+            "name": "Escaldes-Engordany",
+            "areas": [
+              "Escaldes",
+              "Engordany"
+            ]
+          },
+          {
+            "name": "Escaldes",
+            "areas": [
+              "Escaldes",
+              "Engolasters"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "La Massana",
+        "districts": [
+          {
+            "name": "La Massana",
+            "areas": [
+              "La Massana",
+              "Pal"
+            ]
+          },
+          {
+            "name": "Arinsal",
+            "areas": [
+              "Arinsal",
+              "Erts"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ordino",
+        "districts": [
+          {
+            "name": "Ordino",
+            "areas": [
+              "Ordino",
+              "La Cortinada"
+            ]
+          },
+          {
+            "name": "La Cortinada",
+            "areas": [
+              "La Cortinada",
+              "Sornàs"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sant Julià de Lòria",
+        "districts": [
+          {
+            "name": "Sant Julià de Lòria",
+            "areas": [
+              "Sant Julià",
+              "Nagol"
+            ]
+          },
+          {
+            "name": "Nagol",
+            "areas": [
+              "Nagol",
+              "Aixirivall"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary co-principality. The Bishop of Urgell and the President of France are co-princes; the General Council elects the head of government, who appoints the executive council.",
+  "executive": "Verified 2 December 2026: Episcopal co-prince Josep-Lluís Serrano Pentinat and French co-prince Emmanuel Macron. Head of Government Xavier Espot Zamora has led the Democrats for Andorra executive since 16 May 2019; the current ministers were named by Decret 215/2023 of 16 May 2023 and are still marked in office.",
+  "repoDescription": "Andorra portal for Xavier Espot Zamora's executive: CASS, the finance ministry, and education and universities in Andorra la Vella. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Executive_Council_of_Andorra",
+    "https://www.govern.ad/"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-health",
+      "name": "Ministry of Health",
+      "description": "Helena Mas Santuré has been Minister of Health since 17 May 2023. The desk covers the public health service residents reach alongside CASS coverage.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Public health card",
+          "description": "Public health card is filed with Ministry of Health. Helena Mas Santuré has been Minister of Health since 17 May 2023. The desk covers the public health service residents reach alongside CASS coverage."
+        },
+        {
+          "name": "Hospital referral in Andorra la Vella",
+          "description": "Hospital referral in Andorra la Vella is filed with Ministry of Health. Helena Mas Santuré has been Minister of Health since 17 May 2023. The desk covers the public health service residents reach alongside CASS coverage."
+        },
+        {
+          "name": "Vaccination certificate",
+          "description": "Vaccination certificate is filed with Ministry of Health. Helena Mas Santuré has been Minister of Health since 17 May 2023. The desk covers the public health service residents reach alongside CASS coverage."
+        }
+      ],
+      "commonIssues": [
+        "The Andorran passport or census certificate spelling does not match the Public health card file, so Ministry of Health sends the applicant back.",
+        "Hospital referral in Andorra la Vella slots in Andorra la Vella fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vaccination certificate was issued without the stamp Ministry of Health requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Andorran passport or census certificate. Ministry of Health will not open a Public health card file from a phone photo alone.",
+        "Keep the stamped receipt for Hospital referral in Andorra la Vella with the Andorran passport or census certificate until Ministry of Health marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Public health card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Public health card",
+              "body": "Helena Mas Santuré has been Minister of Health since 17 May 2023. The desk covers the public health service residents reach alongside CASS coverage. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Andorran passport or census certificate to the form",
+              "body": "The name and number on the Andorran passport or census certificate must match the Public health card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Public health card receipt before you leave Andorra la Vella. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-institutional-relations-education-and-universities",
+      "name": "Ministry of Institutional Relations, Education and Universities",
+      "description": "Ladislau Baró Solà holds education and universities together with institutional relations. Schools and the University of Andorra sit here, not in a separate education-only ministry.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "School enrolment",
+          "description": "School enrolment is filed with Ministry of Institutional Relations, Education and Universities. Ladislau Baró Solà holds education and universities together with institutional relations. Schools and the University of Andorra sit here, not in a separate education-only ministry."
+        },
+        {
+          "name": "University of Andorra registration",
+          "description": "University of Andorra registration is filed with Ministry of Institutional Relations, Education and Universities. Ladislau Baró Solà holds education and universities together with institutional relations. Schools and the University of Andorra sit here, not in a separate education-only ministry."
+        },
+        {
+          "name": "Diploma attestation",
+          "description": "Diploma attestation is filed with Ministry of Institutional Relations, Education and Universities. Ladislau Baró Solà holds education and universities together with institutional relations. Schools and the University of Andorra sit here, not in a separate education-only ministry."
+        }
+      ],
+      "commonIssues": [
+        "The Andorran passport or census certificate spelling does not match the School enrolment file, so Ministry of Institutional Relations, Education and Universities sends the applicant back.",
+        "University of Andorra registration slots in Andorra la Vella fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Diploma attestation was issued without the stamp Ministry of Institutional Relations, Education and Universities requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Andorran passport or census certificate. Ministry of Institutional Relations, Education and Universities will not open a School enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for University of Andorra registration with the Andorran passport or census certificate until Ministry of Institutional Relations, Education and Universities marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File School enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for School enrolment",
+              "body": "Ladislau Baró Solà holds education and universities together with institutional relations. Schools and the University of Andorra sit here, not in a separate education-only ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Andorran passport or census certificate to the form",
+              "body": "The name and number on the Andorran passport or census certificate must match the School enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the School enrolment receipt before you leave Andorra la Vella. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-finance",
+      "name": "Ministry of Finance",
+      "description": "Ramon Lladós Bernaus has been finance minister since 17 May 2023. Direct taxes and the government budget are filed with this small treasury.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "Income tax return",
+          "description": "Income tax return is filed with Ministry of Finance. Ramon Lladós Bernaus has been finance minister since 17 May 2023. Direct taxes and the government budget are filed with this small treasury."
+        },
+        {
+          "name": "Tax residence certificate",
+          "description": "Tax residence certificate is filed with Ministry of Finance. Ramon Lladós Bernaus has been finance minister since 17 May 2023. Direct taxes and the government budget are filed with this small treasury."
+        },
+        {
+          "name": "Budget payment receipt",
+          "description": "Budget payment receipt is filed with Ministry of Finance. Ramon Lladós Bernaus has been finance minister since 17 May 2023. Direct taxes and the government budget are filed with this small treasury."
+        }
+      ],
+      "commonIssues": [
+        "The Andorran passport or census certificate spelling does not match the Income tax return file, so Ministry of Finance sends the applicant back.",
+        "Tax residence certificate slots in Andorra la Vella fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Budget payment receipt was issued without the stamp Ministry of Finance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Andorran passport or census certificate. Ministry of Finance will not open a Income tax return file from a phone photo alone.",
+        "Keep the stamped receipt for Tax residence certificate with the Andorran passport or census certificate until Ministry of Finance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Income tax return",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Income tax return",
+              "body": "Ramon Lladós Bernaus has been finance minister since 17 May 2023. Direct taxes and the government budget are filed with this small treasury. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Andorran passport or census certificate to the form",
+              "body": "The name and number on the Andorran passport or census certificate must match the Income tax return form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Income tax return receipt before you leave Andorra la Vella. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-external-affairs",
+      "name": "Ministry of External Affairs",
+      "description": "Imma Tor Faus runs external affairs, including Andorran passports and relations with the co-princes' neighbours.",
+      "icon": "Globe",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Andorran passport file",
+          "description": "Andorran passport file is filed with Ministry of External Affairs. Imma Tor Faus runs external affairs, including Andorran passports and relations with the co-princes' neighbours."
+        },
+        {
+          "name": "Consular attestation",
+          "description": "Consular attestation is filed with Ministry of External Affairs. Imma Tor Faus runs external affairs, including Andorran passports and relations with the co-princes' neighbours."
+        },
+        {
+          "name": "Treaty enquiry",
+          "description": "Treaty enquiry is filed with Ministry of External Affairs. Imma Tor Faus runs external affairs, including Andorran passports and relations with the co-princes' neighbours."
+        }
+      ],
+      "commonIssues": [
+        "The Andorran passport or census certificate spelling does not match the Andorran passport file file, so Ministry of External Affairs sends the applicant back.",
+        "Consular attestation slots in Andorra la Vella fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Treaty enquiry was issued without the stamp Ministry of External Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Andorran passport or census certificate. Ministry of External Affairs will not open a Andorran passport file file from a phone photo alone.",
+        "Keep the stamped receipt for Consular attestation with the Andorran passport or census certificate until Ministry of External Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Andorran passport file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Andorran passport file",
+              "body": "Imma Tor Faus runs external affairs, including Andorran passports and relations with the co-princes' neighbours. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Andorran passport or census certificate to the form",
+              "body": "The name and number on the Andorran passport or census certificate must match the Andorran passport file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Andorran passport file receipt before you leave Andorra la Vella. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-justice-and-interior",
+      "name": "Ministry of Justice and Interior",
+      "description": "Ester Molné Soldevila combines justice and interior, including the Police Corps of Andorra and residence questions.",
+      "icon": "Scale",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Police report copy",
+          "description": "Police report copy is filed with Ministry of Justice and Interior. Ester Molné Soldevila combines justice and interior, including the Police Corps of Andorra and residence questions."
+        },
+        {
+          "name": "Residence authorisation",
+          "description": "Residence authorisation is filed with Ministry of Justice and Interior. Ester Molné Soldevila combines justice and interior, including the Police Corps of Andorra and residence questions."
+        },
+        {
+          "name": "Criminal record extract",
+          "description": "Criminal record extract is filed with Ministry of Justice and Interior. Ester Molné Soldevila combines justice and interior, including the Police Corps of Andorra and residence questions."
+        }
+      ],
+      "commonIssues": [
+        "The Andorran passport or census certificate spelling does not match the Police report copy file, so Ministry of Justice and Interior sends the applicant back.",
+        "Residence authorisation slots in Andorra la Vella fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Criminal record extract was issued without the stamp Ministry of Justice and Interior requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Andorran passport or census certificate. Ministry of Justice and Interior will not open a Police report copy file from a phone photo alone.",
+        "Keep the stamped receipt for Residence authorisation with the Andorran passport or census certificate until Ministry of Justice and Interior marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Police report copy",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Police report copy",
+              "body": "Ester Molné Soldevila combines justice and interior, including the Police Corps of Andorra and residence questions. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Andorran passport or census certificate to the form",
+              "body": "The name and number on the Andorran passport or census certificate must match the Police report copy form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Police report copy receipt before you leave Andorra la Vella. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-social-affairs-and-civil-service",
+      "name": "Ministry of Social Affairs and Civil Service",
+      "description": "Trinitat Marín González holds social affairs and the civil service. CASS benefits are the file most households open here.",
+      "icon": "HandHeart",
+      "accent": "#9D174D",
+      "services": [
+        {
+          "name": "CASS affiliation",
+          "description": "CASS affiliation is filed with Ministry of Social Affairs and Civil Service. Trinitat Marín González holds social affairs and the civil service. CASS benefits are the file most households open here."
+        },
+        {
+          "name": "Civil service vacancy",
+          "description": "Civil service vacancy is filed with Ministry of Social Affairs and Civil Service. Trinitat Marín González holds social affairs and the civil service. CASS benefits are the file most households open here."
+        },
+        {
+          "name": "Family benefit file",
+          "description": "Family benefit file is filed with Ministry of Social Affairs and Civil Service. Trinitat Marín González holds social affairs and the civil service. CASS benefits are the file most households open here."
+        }
+      ],
+      "commonIssues": [
+        "The Andorran passport or census certificate spelling does not match the CASS affiliation file, so Ministry of Social Affairs and Civil Service sends the applicant back.",
+        "Civil service vacancy slots in Andorra la Vella fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Family benefit file was issued without the stamp Ministry of Social Affairs and Civil Service requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Andorran passport or census certificate. Ministry of Social Affairs and Civil Service will not open a CASS affiliation file from a phone photo alone.",
+        "Keep the stamped receipt for Civil service vacancy with the Andorran passport or census certificate until Ministry of Social Affairs and Civil Service marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File CASS affiliation",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for CASS affiliation",
+              "body": "Trinitat Marín González holds social affairs and the civil service. CASS benefits are the file most households open here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Andorran passport or census certificate to the form",
+              "body": "The name and number on the Andorran passport or census certificate must match the CASS affiliation form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the CASS affiliation receipt before you leave Andorra la Vella. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-presidency-economy-labour-and-housing",
+      "name": "Ministry of Presidency, Economy, Labour and Housing",
+      "description": "Conxita Marsol Riart holds the presidency portfolio together with economy, labour, and housing, the bundle Espot named in 2023.",
+      "icon": "Home",
+      "accent": "#9A3412",
+      "services": [
+        {
+          "name": "Work contract registration",
+          "description": "Work contract registration is filed with Ministry of Presidency, Economy, Labour and Housing. Conxita Marsol Riart holds the presidency portfolio together with economy, labour, and housing, the bundle Espot named in 2023."
+        },
+        {
+          "name": "Housing aid file",
+          "description": "Housing aid file is filed with Ministry of Presidency, Economy, Labour and Housing. Conxita Marsol Riart holds the presidency portfolio together with economy, labour, and housing, the bundle Espot named in 2023."
+        },
+        {
+          "name": "Company opening receipt",
+          "description": "Company opening receipt is filed with Ministry of Presidency, Economy, Labour and Housing. Conxita Marsol Riart holds the presidency portfolio together with economy, labour, and housing, the bundle Espot named in 2023."
+        }
+      ],
+      "commonIssues": [
+        "The Andorran passport or census certificate spelling does not match the Work contract registration file, so Ministry of Presidency, Economy, Labour and Housing sends the applicant back.",
+        "Housing aid file slots in Andorra la Vella fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Company opening receipt was issued without the stamp Ministry of Presidency, Economy, Labour and Housing requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Andorran passport or census certificate. Ministry of Presidency, Economy, Labour and Housing will not open a Work contract registration file from a phone photo alone.",
+        "Keep the stamped receipt for Housing aid file with the Andorran passport or census certificate until Ministry of Presidency, Economy, Labour and Housing marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Work contract registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Work contract registration",
+              "body": "Conxita Marsol Riart holds the presidency portfolio together with economy, labour, and housing, the bundle Espot named in 2023. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Andorran passport or census certificate to the form",
+              "body": "The name and number on the Andorran passport or census certificate must match the Work contract registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Work contract registration receipt before you leave Andorra la Vella. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-tourism-and-commerce",
+      "name": "Ministry of Tourism and Commerce",
+      "description": "Jordi Torres Falcó licenses commerce and the ski and shop tourism that funds the parishes.",
+      "icon": "Briefcase",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "Commerce licence",
+          "description": "Commerce licence is filed with Ministry of Tourism and Commerce. Jordi Torres Falcó licenses commerce and the ski and shop tourism that funds the parishes."
+        },
+        {
+          "name": "Tourist establishment classification",
+          "description": "Tourist establishment classification is filed with Ministry of Tourism and Commerce. Jordi Torres Falcó licenses commerce and the ski and shop tourism that funds the parishes."
+        },
+        {
+          "name": "Shop opening receipt",
+          "description": "Shop opening receipt is filed with Ministry of Tourism and Commerce. Jordi Torres Falcó licenses commerce and the ski and shop tourism that funds the parishes."
+        }
+      ],
+      "commonIssues": [
+        "The Andorran passport or census certificate spelling does not match the Commerce licence file, so Ministry of Tourism and Commerce sends the applicant back.",
+        "Tourist establishment classification slots in Andorra la Vella fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Shop opening receipt was issued without the stamp Ministry of Tourism and Commerce requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Andorran passport or census certificate. Ministry of Tourism and Commerce will not open a Commerce licence file from a phone photo alone.",
+        "Keep the stamped receipt for Tourist establishment classification with the Andorran passport or census certificate until Ministry of Tourism and Commerce marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Commerce licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Commerce licence",
+              "body": "Jordi Torres Falcó licenses commerce and the ski and shop tourism that funds the parishes. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Andorran passport or census certificate to the form",
+              "body": "The name and number on the Andorran passport or census certificate must match the Commerce licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Commerce licence receipt before you leave Andorra la Vella. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-territorial-ordering-and-urbanism",
+      "name": "Ministry of Territorial Ordering and Urbanism",
+      "description": "Raul Ferré Bonet handles parish urban plans and building permits. Land in the valleys is scarce and this desk is where the plan is read.",
+      "icon": "Building2",
+      "accent": "#92400E",
+      "services": [
+        {
+          "name": "Building permit",
+          "description": "Building permit is filed with Ministry of Territorial Ordering and Urbanism. Raul Ferré Bonet handles parish urban plans and building permits. Land in the valleys is scarce and this desk is where the plan is read."
+        },
+        {
+          "name": "Urban plan extract",
+          "description": "Urban plan extract is filed with Ministry of Territorial Ordering and Urbanism. Raul Ferré Bonet handles parish urban plans and building permits. Land in the valleys is scarce and this desk is where the plan is read."
+        },
+        {
+          "name": "Land-use certificate",
+          "description": "Land-use certificate is filed with Ministry of Territorial Ordering and Urbanism. Raul Ferré Bonet handles parish urban plans and building permits. Land in the valleys is scarce and this desk is where the plan is read."
+        }
+      ],
+      "commonIssues": [
+        "The Andorran passport or census certificate spelling does not match the Building permit file, so Ministry of Territorial Ordering and Urbanism sends the applicant back.",
+        "Urban plan extract slots in Andorra la Vella fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Land-use certificate was issued without the stamp Ministry of Territorial Ordering and Urbanism requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Andorran passport or census certificate. Ministry of Territorial Ordering and Urbanism will not open a Building permit file from a phone photo alone.",
+        "Keep the stamped receipt for Urban plan extract with the Andorran passport or census certificate until Ministry of Territorial Ordering and Urbanism marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Building permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Building permit",
+              "body": "Raul Ferré Bonet handles parish urban plans and building permits. Land in the valleys is scarce and this desk is where the plan is read. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Andorran passport or census certificate to the form",
+              "body": "The name and number on the Andorran passport or census certificate must match the Building permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Building permit receipt before you leave Andorra la Vella. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-environment-agriculture-and-livestock",
+      "name": "Ministry of Environment, Agriculture and Livestock",
+      "description": "Guillem Casal Font combines environment, agriculture, and livestock, a real Andorran bundle rather than three separate ministries.",
+      "icon": "Leaf",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Livestock holding register",
+          "description": "Livestock holding register is filed with Ministry of Environment, Agriculture and Livestock. Guillem Casal Font combines environment, agriculture, and livestock, a real Andorran bundle rather than three separate ministries."
+        },
+        {
+          "name": "Environmental permit",
+          "description": "Environmental permit is filed with Ministry of Environment, Agriculture and Livestock. Guillem Casal Font combines environment, agriculture, and livestock, a real Andorran bundle rather than three separate ministries."
+        },
+        {
+          "name": "Mountain grazing authorisation",
+          "description": "Mountain grazing authorisation is filed with Ministry of Environment, Agriculture and Livestock. Guillem Casal Font combines environment, agriculture, and livestock, a real Andorran bundle rather than three separate ministries."
+        }
+      ],
+      "commonIssues": [
+        "The Andorran passport or census certificate spelling does not match the Livestock holding register file, so Ministry of Environment, Agriculture and Livestock sends the applicant back.",
+        "Environmental permit slots in Andorra la Vella fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Mountain grazing authorisation was issued without the stamp Ministry of Environment, Agriculture and Livestock requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Andorran passport or census certificate. Ministry of Environment, Agriculture and Livestock will not open a Livestock holding register file from a phone photo alone.",
+        "Keep the stamped receipt for Environmental permit with the Andorran passport or census certificate until Ministry of Environment, Agriculture and Livestock marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Livestock holding register",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Livestock holding register",
+              "body": "Guillem Casal Font combines environment, agriculture, and livestock, a real Andorran bundle rather than three separate ministries. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Andorran passport or census certificate to the form",
+              "body": "The name and number on the Andorran passport or census certificate must match the Livestock holding register form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Livestock holding register receipt before you leave Andorra la Vella. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-culture-youth-and-sports",
+      "name": "Ministry of Culture, Youth and Sports",
+      "description": "Mònica Bonell Tuset holds culture, youth, and sports, including Catalan-language cultural programmes.",
+      "icon": "Landmark",
+      "accent": "#7C2D12",
+      "services": [
+        {
+          "name": "Cultural grant file",
+          "description": "Cultural grant file is filed with Ministry of Culture, Youth and Sports. Mònica Bonell Tuset holds culture, youth, and sports, including Catalan-language cultural programmes."
+        },
+        {
+          "name": "Sports federation recognition",
+          "description": "Sports federation recognition is filed with Ministry of Culture, Youth and Sports. Mònica Bonell Tuset holds culture, youth, and sports, including Catalan-language cultural programmes."
+        },
+        {
+          "name": "Youth programme enrolment",
+          "description": "Youth programme enrolment is filed with Ministry of Culture, Youth and Sports. Mònica Bonell Tuset holds culture, youth, and sports, including Catalan-language cultural programmes."
+        }
+      ],
+      "commonIssues": [
+        "The Andorran passport or census certificate spelling does not match the Cultural grant file file, so Ministry of Culture, Youth and Sports sends the applicant back.",
+        "Sports federation recognition slots in Andorra la Vella fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Youth programme enrolment was issued without the stamp Ministry of Culture, Youth and Sports requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Andorran passport or census certificate. Ministry of Culture, Youth and Sports will not open a Cultural grant file file from a phone photo alone.",
+        "Keep the stamped receipt for Sports federation recognition with the Andorran passport or census certificate until Ministry of Culture, Youth and Sports marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cultural grant file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Cultural grant file",
+              "body": "Mònica Bonell Tuset holds culture, youth, and sports, including Catalan-language cultural programmes. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Andorran passport or census certificate to the form",
+              "body": "The name and number on the Andorran passport or census certificate must match the Cultural grant file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Cultural grant file receipt before you leave Andorra la Vella. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
